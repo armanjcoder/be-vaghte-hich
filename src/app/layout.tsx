@@ -3,7 +3,7 @@ import "@fontsource/vazirmatn/400.css";
 import "@fontsource/vazirmatn/500.css";
 import "@fontsource/vazirmatn/700.css";
 import "@fontsource/vazirmatn/800.css";
-import "@fontsource/lalezar";
+import "@fontsource/vazirmatn/900.css";
 import "@fontsource/gulzar";
 import "@/styles/globals.css";
 import Header from "@/components/Header";

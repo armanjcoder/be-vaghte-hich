@@ -7,7 +7,8 @@
 
 .wordmark {
   font-family: var(--font-display);
-  font-size: clamp(2.4rem, 8vw, 4.2rem);
+  font-weight: 900;
+  font-size: 48px;
   line-height: 1.2;
   color: transparent;
   background: linear-gradient(180deg, #e6d9c6 30%, rgba(242, 231, 216, 0.25));
@@ -17,20 +18,20 @@
 
 .location {
   color: var(--color-primary);
-  font-size: 0.85rem;
+  font-size: 16px;
   letter-spacing: 1px;
   margin: 8px 0 24px;
 }
 
 .poem {
-  font-size: 1.02rem;
+  font-size: 20px;
   color: var(--color-text-muted);
   line-height: 2.1;
 }
 
 .poemAuthor {
   color: var(--color-primary);
-  font-size: 0.85rem;
+  font-size: 16px;
   margin-top: 8px;
   letter-spacing: 1px;
 }
@@ -50,5 +51,11 @@
 .copy {
   margin-top: 8px;
   color: rgba(168, 149, 132, 0.7);
-  font-size: 0.8rem;
+  font-size: 16px;
+}
+
+@media (max-width: 860px) {
+  .wordmark {
+    font-size: 28px;
+  }
 }

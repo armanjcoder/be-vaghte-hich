@@ -9,8 +9,7 @@ export default function FeedbackPage() {
       <p className={styles.kicker}>نظرسنجی مشتریان</p>
       <h1 className="page-title">یادداشتی<br />برای ما بگذارید</h1>
       <p className="page-subtitle">
-        هر چیز که بنویسی خوانده می‌شود؛
-        قول نمی‌دهیم جواب بدهیم، قول می‌دهیم بخوانیم.
+        هر چیزی که بنویسی خوانده می‌شود؛ قول می‌دهیم بخوانیم.
       </p>
       <Reveal delay={150}>
         <FeedbackForm />

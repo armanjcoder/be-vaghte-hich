@@ -90,7 +90,7 @@ export default function HomePage() {
       <section>
         <div className={styles.galleryHead}>
           <h2 className={styles.sectionTitle}>گوشه‌هایی از کافه</h2>
-          <p className={styles.sectionSub}>عکس‌های واقعی از کوچه و درِ کافه؛ عکس‌های داخل به‌زودی.</p>
+          <p className={styles.sectionSub}>عکس‌های واقعی از کوچه و درِ کافه.</p>
         </div>
         <div className={styles.gallery}>
           {site.gallery.map((g, i) => (

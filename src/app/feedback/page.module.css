@@ -8,7 +8,7 @@
 
 .kicker {
   color: var(--color-primary);
-  letter-spacing: 4px;
-  font-size: 0.82rem;
+  letter-spacing: 2px;
+  font-size: 16px;
   margin-top: 32px;
 }

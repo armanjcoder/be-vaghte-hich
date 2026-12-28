@@ -63,14 +63,15 @@
 
 .logo {
   font-family: var(--font-display);
-  font-size: 1.45rem;
+  font-weight: 900;
+  font-size: 20px;
   color: var(--color-text);
 }
 
 .logoSub {
-  font-size: 0.68rem;
+  font-size: 16px;
   color: var(--color-text-muted);
-  letter-spacing: 2px;
+  letter-spacing: 0;
 }
 
 .nav {
@@ -82,7 +83,7 @@
 .nav a {
   color: var(--color-text-muted);
   font-weight: 500;
-  font-size: 0.98rem;
+  font-size: 16px;
   position: relative;
   padding: 8px 0;
   transition: color 0.2s;

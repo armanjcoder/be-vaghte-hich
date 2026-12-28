@@ -16,8 +16,7 @@ export default function MenuPage() {
         <p className={styles.menuKicker}>منوی کافه</p>
         <h1 className="page-title">ببین چه<br />داریم</h1>
         <p className="page-subtitle">
-          قیمت‌ها به تومان است؛ اگر دنبال چیزی هستی که تو منو نیست،
-          بپرس — گاهی در آشپزخانه اتفاقاتی می‌افتد.
+          قیمت‌ها به تومان است؛ چیزی که نیست ولی دلت می‌خواهد را بپرس.
         </p>
       </header>
 

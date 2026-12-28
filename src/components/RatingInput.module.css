@@ -18,8 +18,8 @@
   background: var(--color-bg-raised);
   color: var(--color-text-muted);
   font-family: var(--font);
-  font-size: 0.95rem;
-  font-weight: 600;
+  font-size: 16px;
+  font-weight: 700;
   cursor: pointer;
   transition: all 0.15s;
 }
@@ -34,12 +34,12 @@
   background: var(--color-primary);
   border-color: var(--color-primary);
   color: var(--color-primary-contrast);
-  font-weight: 800;
+  font-weight: 900;
   box-shadow: 0 6px 16px rgba(217, 160, 91, 0.3);
 }
 
 .label {
   color: var(--color-text-muted);
-  font-size: 0.82rem;
+  font-size: 16px;
   letter-spacing: 0.5px;
 }

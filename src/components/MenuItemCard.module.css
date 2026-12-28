@@ -24,9 +24,8 @@
 }
 
 .name {
-  font-size: 1.08rem;
-  font-weight: 700;
-  white-space: nowrap;
+  font-size: 20px;
+  font-weight: 800;
 }
 
 .leader {
@@ -39,14 +38,14 @@
 .price {
   color: var(--color-primary);
   font-weight: 800;
-  font-size: 0.98rem;
+  font-size: 20px;
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
 }
 
 .desc {
   color: var(--color-text-muted);
-  font-size: 0.88rem;
+  font-size: 16px;
   margin-top: 4px;
   max-width: 90%;
 }
@@ -60,16 +59,16 @@
 }
 
 .tag {
-  font-size: 0.7rem;
+  font-size: 16px;
   color: var(--color-text-muted);
   border: 1px solid var(--color-border);
   border-radius: 999px;
-  padding: 1px 9px;
-  letter-spacing: 0.5px;
+  padding: 0 8px;
+  letter-spacing: 0;
 }
 
 .unavailableStamp {
-  font-size: 0.72rem;
+  font-size: 16px;
   color: var(--color-error);
   border: 1px solid rgba(216, 115, 79, 0.5);
   border-radius: 8px;

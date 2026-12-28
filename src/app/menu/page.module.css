@@ -4,8 +4,8 @@
 
 .menuKicker {
   color: var(--color-primary);
-  letter-spacing: 4px;
-  font-size: 0.82rem;
+  letter-spacing: 2px;
+  font-size: 16px;
   margin-top: 32px;
 }
 
@@ -39,8 +39,8 @@
   color: var(--color-text);
   padding: 8px 16px;
   border-radius: 999px;
-  font-weight: 500;
-  font-size: 0.95rem;
+  font-weight: 700;
+  font-size: 16px;
   transition: all 0.2s;
 }
 
