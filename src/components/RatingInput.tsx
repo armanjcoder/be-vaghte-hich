@@ -32,8 +32,8 @@ export default function RatingInput({
       </div>
       <span className={styles.label}>
         {value > 0
-          ? `امتیاز شما: ${value.toLocaleString("fa-IR")} از ۱۰`
-          : "از ۱ تا ۱۰ انتخاب کنید"}
+          ? `${value.toLocaleString("fa-IR")} از ۱۰ — ممنون`
+          : "با انگشت انتخاب کن"}
       </span>
     </div>
   );

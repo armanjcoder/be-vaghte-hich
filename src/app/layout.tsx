@@ -14,7 +14,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: `کافه ${site.name} — یزد، بافت تاریخی`,
-  description: `${site.tagline} — کافه «${site.name}» در بافت تاریخی یزد؛ منوی آنلاین و نظرسنجی مشتریان.`,
+  description: `مکث کن؛ دنیا صبر می‌کند — کافه «${site.name}» در بافت تاریخی یزد. منوی آنلاین و نظرسنجی مهمانان.`,
 };
 
 export const viewport: Viewport = {

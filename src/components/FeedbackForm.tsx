@@ -51,13 +51,13 @@ export default function FeedbackForm() {
       <div className={styles.success}>
         <div className={styles.successStamp} aria-hidden="true">✓</div>
         <p className={styles.successTitle}>ثبت شد</p>
-        <p>ممنون از شما؛ یادداشتتان به دست ما رسید و خوانده می‌شود.</p>
+        <p>ممنون؛ یادداشتت رسید و خوانده می‌شود. قول دادیم بخوانیم.</p>
         <button
           type="button"
           className="btn btn-secondary"
           onClick={() => setStatus("idle")}
         >
-          یادداشت دیگری بگذارید
+          یکی دیگر هم بنویس
         </button>
       </div>
     );
@@ -71,19 +71,19 @@ export default function FeedbackForm() {
       </div>
 
       <div className={styles.field}>
-        <label htmlFor="name">نام (اختیاری)</label>
+        <label htmlFor="name">اسمت (اختیاری)</label>
         <input
           id="name"
           type="text"
           value={name}
           onChange={(e) => setName(e.target.value)}
-          placeholder="اگر دوست دارید…"
+          placeholder="هر اسمی که راحت‌تری باهاش"
           className={styles.input}
         />
       </div>
 
       <div className={styles.field}>
-        <label>نوع یادداشت</label>
+        <label>این از کدوم قسمه؟</label>
         <div className={styles.typeRow}>
           {TYPES.map((t) => (
             <button
@@ -99,7 +99,7 @@ export default function FeedbackForm() {
       </div>
 
       <div className={styles.field}>
-        <label>امتیاز شما از تجربه‌تان</label>
+        <label>از ۱ تا ۱۰، چند می‌دی؟</label>
         <RatingInput value={rating} onChange={setRating} />
       </div>
 
@@ -109,7 +109,7 @@ export default function FeedbackForm() {
           id="message"
           value={message}
           onChange={(e) => setMessage(e.target.value)}
-          placeholder="آنچه دوست داشتید بگویید…"
+          placeholder="هر چی که دلت خواست بنویس…"
           rows={5}
           required
           className={styles.input}

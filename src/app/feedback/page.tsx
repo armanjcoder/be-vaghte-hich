@@ -9,8 +9,8 @@ export default function FeedbackPage() {
       <p className={styles.kicker}>نظرسنجی مشتریان</p>
       <h1 className="page-title">یادداشتی<br />برای ما بگذارید</h1>
       <p className="page-subtitle">
-        نظر، پیشنهاد یا انتقادتان را بنویسید و به تجربه‌تان امتیاز دهید.
-        همهٔ پیام‌ها خوانده می‌شوند — قول نمی‌دهیم جواب بدهیم، ولی قول می‌دهیم بخوانیم.
+        هر چیز که بنویسی خوانده می‌شود؛
+        قول نمی‌دهیم جواب بدهیم، قول می‌دهیم بخوانیم.
       </p>
       <Reveal delay={150}>
         <FeedbackForm />

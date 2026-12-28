@@ -14,10 +14,10 @@ export default function MenuPage() {
     <>
       <header className={styles.menuHero}>
         <p className={styles.menuKicker}>منوی کافه</p>
-        <h1 className="page-title">آنچه امروز<br />برایتان آماده است</h1>
+        <h1 className="page-title">ببین چه<br />داریم</h1>
         <p className="page-subtitle">
-          قیمت‌ها به تومان است؛ هر چیزی را که دوست داشتید سفارش دهید و اگر
-          چیزی نبود بپرسید — گاهی آف‌منو داریم.
+          قیمت‌ها به تومان است؛ اگر دنبال چیزی هستی که تو منو نیست،
+          بپرس — گاهی در آشپزخانه اتفاقاتی می‌افتد.
         </p>
       </header>
 

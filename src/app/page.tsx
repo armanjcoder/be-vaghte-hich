@@ -7,7 +7,7 @@ import styles from "./page.module.css";
 
 /**
  * صفحه اصلی — «شب‌های مکث» (موبایل‌محور)
- * عکس‌های دموی یزد؛ قاب‌ها با عکس‌های واقعی کافه پر می‌شوند.
+ * عکس‌های واقعی کافه — بافت تاریخی یزد.
  */
 
 export default function HomePage() {
@@ -19,7 +19,7 @@ export default function HomePage() {
       <section className={styles.hero}>
         <div className={styles.heroText}>
           <p className={styles.kicker}>
-            <span className={styles.kickerDot} /> کافه‌ای برای مکث کردن
+            <span className={styles.kickerDot} /> برای کسانی که عجله ندارند
           </p>
           <h1 className={styles.heroTitle}>
             <span className={styles.heroLine1}>به وقتِ</span>
@@ -28,19 +28,19 @@ export default function HomePage() {
           <p className={styles.heroTagline}>{site.tagline}</p>
           <div className={styles.cta}>
             <Link href="/menu" className="btn">
-              دیدن منو
+              منو را ببین
               <span aria-hidden="true">←</span>
             </Link>
             <Link href="/feedback" className="btn btn-secondary">
-              گذاشتن یادداشت
+              یک یادداشت بگذار
             </Link>
           </div>
-          {site.location && <p className={styles.heroLocation}>📍 {site.location}</p>}
+          {site.location && <p className={styles.heroLocation}>— {site.location}</p>}
         </div>
 
         <div className={styles.heroArt}>
           <SignLogo />
-          <p className={styles.heroCaption}>تابلوی واقعی کافه — بازآفرینی دیجیتال</p>
+          <p className={styles.heroCaption}>همان تابلوی بالای در کافه</p>
         </div>
       </section>
 
@@ -64,18 +64,19 @@ export default function HomePage() {
           فردا که نیامده‌ست، فریاد مکن.
         </p>
         <p className={styles.manifestoText}>
-          «به وقت هیچ» یعنی همین‌جا و همین‌حالا؛ جایی بدون عجله، که در آن
-          فنجان قهوه‌ات را جدی می‌گیریم و لحظه‌هایت را از تو نمی‌گیریم.
+          «به وقت هیچ» یعنی همین‌حالا؛ نه حسرت دیروز و نه استرس فردا.
+          چای که داغ است بنوش، قهوه که رسید بخور — و اگر اصلاً هیچ‌کاری
+          نکردی، کسی نگاهت نمی‌کند.
         </p>
-        <p className={styles.manifestoAuthor}>— برگرفته از خیام</p>
+        <p className={styles.manifestoAuthor}>— خیام، رباعیات</p>
       </Reveal>
 
       {/* ═══ سه ستون تجربه ═══ */}
       <section className={styles.pillars}>
         {[
-          { n: "۰۱", title: "قهوهٔ درست", text: "دانه‌های تازه‌رُست و عصاره‌گیری دقیق؛ از اسپرسو تا دمی." },
-          { n: "۰۲", title: "فضای مکث", text: "نور گرم فانوس‌ها، فرش کهن و صندلی‌هایی که اجازه می‌دهند بیشتر بمانی." },
-          { n: "۰۳", title: "یزد، بافت تاریخی", text: "در کوچه‌های کاهگلی مسجد جامع؛ میان بادگیرها و گنبدها." },
+          { n: "۰۱", title: "قهوه، درست‌حسابی", text: "دانهٔ تازه‌رسترشده و عصاره‌گیریِ بی‌عجله؛ از اسپرسو تا قهوهٔ دمی، بدون ادا." },
+          { n: "۰۲", title: "جایی برای چند دقیقه هیچی", text: "نور فانوس‌ها، فرشِ کهنه و صندلی‌هایی که برای ماندن ساخته شده‌اند، نه برای بلند شدن." },
+          { n: "۰۳", title: "بافت قدیم یزد", text: "در دل کوچه‌های کاهگلی مسجد جامع؛ جایی که بادگیرها هنوز نفس می‌کشند و دیوارها قصه دارند." },
         ].map((p, i) => (
           <Reveal key={p.n} delay={i * 130} className={styles.pillar}>
             <span className={styles.pillarNum}>{p.n}</span>
@@ -85,11 +86,11 @@ export default function HomePage() {
         ))}
       </section>
 
-      {/* ═══ گالری — قاب‌های طاقی با عکس‌های دموی یزد ═══ */}
+      {/* ═══ گالری — قاب‌های طاقی با عکس‌های واقعی ═══ */}
       <section>
         <div className={styles.galleryHead}>
-          <h2 className={styles.sectionTitle}>گوشه‌های کافه</h2>
-          <p className={styles.sectionSub}>عکس‌های دمو از فضای تاریخی یزد — به‌زودی عکس‌های واقعی کافهٔ خودمان.</p>
+          <h2 className={styles.sectionTitle}>گوشه‌هایی از کافه</h2>
+          <p className={styles.sectionSub}>عکس‌های واقعی از کوچه و درِ کافه؛ عکس‌های داخل به‌زودی.</p>
         </div>
         <div className={styles.gallery}>
           {site.gallery.map((g, i) => (
@@ -117,10 +118,10 @@ export default function HomePage() {
 
       {/* ═══ دعوت پایانی ═══ */}
       <Reveal as="section" className={styles.finalCta}>
-        <p className={styles.finalSmall}>صندلی‌ها منتظرند</p>
+        <p className={styles.finalSmall}>دلت که گرفت، بیا</p>
         <h2 className={styles.finalTitle}>یک فنجان،<br />بدون هیچ دلیلی</h2>
         <Link href="/menu" className="btn">
-          منو را ببینید <span aria-hidden="true">←</span>
+          منو را ببین <span aria-hidden="true">←</span>
         </Link>
       </Reveal>
     </>
