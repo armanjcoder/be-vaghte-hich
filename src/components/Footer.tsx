@@ -6,12 +6,6 @@ export default function Footer() {
   return (
     <footer className={styles.footer}>
       <div className={styles.inner}>
-        <div className={styles.archRow} aria-hidden="true">
-          <span className={styles.archLine} />
-          <span className={styles.star}>✦</span>
-          <span className={styles.archLine} />
-        </div>
-
         <p className={styles.wordmark}>{site.name}</p>
         {site.location && <p className={styles.location}>{site.location}</p>}
 

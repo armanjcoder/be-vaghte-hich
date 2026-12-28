@@ -25,7 +25,6 @@ export default function MenuCategory({
           </h2>
           <span className={styles.count}>{toFa(category.items.length)} آیتم</span>
         </div>
-        <span className={styles.rule} aria-hidden="true" />
       </header>
 
       <div className={styles.items}>

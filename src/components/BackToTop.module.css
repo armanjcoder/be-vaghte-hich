@@ -1,10 +1,10 @@
 .fab {
   position: fixed;
   z-index: 55;
-  bottom: 26px;
-  inset-inline-end: 22px;
-  width: 52px;
-  height: 58px;
+  bottom: 24px;
+  inset-inline-end: 24px;
+  width: 56px;
+  height: 64px;
   border: 1px solid rgba(185, 146, 99, 0.5);
   border-radius: 50% 50% 0 0 / 42% 42% 0 0;
   background: rgba(38, 28, 21, 0.85);
@@ -35,9 +35,9 @@
 
 @media (max-width: 860px) {
   .fab {
-    bottom: calc(76px + env(safe-area-inset-bottom, 0px));
+    bottom: calc(80px + env(safe-area-inset-bottom, 0px));
     inset-inline-end: 16px;
-    width: 46px;
-    height: 52px;
+    width: 48px;
+    height: 56px;
   }
 }

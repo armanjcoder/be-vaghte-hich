@@ -49,7 +49,7 @@ export default function HomePage() {
         <div className={styles.tickerTrack}>
           {[...ticker, ...ticker].map((name, i) => (
             <span key={i} className={styles.tickerItem}>
-              {name} <i className={styles.tickerStar}>✦</i>
+              {name} <i className={styles.tickerStar}>·</i>
             </span>
           ))}
         </div>

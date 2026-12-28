@@ -3,23 +3,23 @@
   position: relative;
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
-  gap: 40px;
+  gap: 48px;
   align-items: center;
-  padding: 56px 0 34px;
+  padding: 64px 0 48px;
   min-height: 68vh;
 }
 
 .kicker {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   font-size: 0.9rem;
   color: var(--color-primary);
   background: rgba(217, 160, 91, 0.08);
   border: 1px solid rgba(217, 160, 91, 0.35);
-  padding: 6px 16px;
+  padding: 8px 16px;
   border-radius: 999px;
-  margin-bottom: 26px;
+  margin-bottom: 16px;
   width: max-content;
 }
 
@@ -40,7 +40,7 @@
   font-family: var(--font-display);
   font-weight: 400;
   line-height: 1.05;
-  margin-bottom: 18px;
+  margin-bottom: 16px;
 }
 
 .heroLine1 {
@@ -72,13 +72,13 @@
 .heroTagline {
   font-size: 1.15rem;
   color: var(--color-text-muted);
-  margin-bottom: 30px;
+  margin-bottom: 32px;
   max-width: 480px;
 }
 
 .cta {
   display: flex;
-  gap: 14px;
+  gap: 16px;
   flex-wrap: wrap;
 }
 
@@ -87,14 +87,14 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 14px;
+  gap: 16px;
 }
 
 /* قاب طاقی بزرگ با عکس واقعی */
 
 
 .heroLocation {
-  margin-top: 18px;
+  margin-top: 16px;
   font-size: 0.88rem;
   color: var(--color-text-muted);
 }
@@ -132,9 +132,7 @@
 /* ═══ تَیکِر ═══ */
 .ticker {
   overflow: hidden;
-  border-top: 1px solid var(--color-border);
-  border-bottom: 1px solid var(--color-border);
-  padding: 10px 0;
+  padding: 16px 0;
   width: 100vw;
   position: relative;
   left: 50%;
@@ -165,20 +163,20 @@
   direction: rtl;
   font-size: 1rem;
   color: var(--color-text-muted);
-  padding: 0 22px;
+  padding: 0 24px;
 }
 
 .tickerStar {
   color: var(--color-primary);
   font-style: normal;
-  margin-inline-start: 6px;
+  margin-inline-start: 8px;
 }
 
 /* ═══ بیانیهٔ کافه ═══ */
 .manifesto {
   position: relative;
   text-align: center;
-  padding: 72px 20px 56px;
+  padding: 96px 16px 64px;
   max-width: 820px;
   margin: 0 auto;
 }
@@ -197,9 +195,8 @@
   font-weight: 400;
   font-size: clamp(1.45rem, 4.2vw, 2.15rem);
   line-height: 2.15;
-  line-height: 1.9;
   color: var(--color-text);
-  margin-bottom: 22px;
+  margin-bottom: 24px;
 }
 
 .manifestoText {
@@ -210,7 +207,7 @@
 }
 
 .manifestoAuthor {
-  margin-top: 14px;
+  margin-top: 16px;
   color: var(--color-primary);
   font-size: 0.82rem;
   letter-spacing: 2px;
@@ -220,15 +217,15 @@
 .pillars {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
-  margin-bottom: 64px;
+  gap: 24px;
+  margin-bottom: 80px;
 }
 
 .pillar {
   background: linear-gradient(180deg, var(--color-surface), var(--color-bg-raised));
   border: 1px solid var(--color-border);
   border-radius: var(--radius);
-  padding: 26px 24px 28px;
+  padding: 32px 24px;
   transition: transform 0.2s, border-color 0.2s;
 }
 
@@ -248,12 +245,12 @@
   color: transparent;
   -webkit-text-stroke: 1px var(--color-primary);
   display: block;
-  margin-bottom: 10px;
+  margin-bottom: 8px;
 }
 
 .pillarTitle {
   font-size: 1.15rem;
-  margin-bottom: 6px;
+  margin-bottom: 8px;
 }
 
 .pillarText {
@@ -266,7 +263,7 @@
   display: flex;
   align-items: baseline;
   justify-content: space-between;
-  gap: 20px;
+  gap: 24px;
   margin-bottom: 24px;
   flex-wrap: wrap;
 }
@@ -285,13 +282,13 @@
 .gallery {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 20px;
+  gap: 24px;
 }
 
 .archCard {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 16px;
   align-items: center;
 }
 
@@ -336,7 +333,7 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 12px;
+  gap: 16px;
   color: rgba(217, 160, 91, 0.65);
   background:
     radial-gradient(circle at 50% 65%, rgba(217, 160, 91, 0.14), transparent 70%);
@@ -356,14 +353,14 @@
 /* ═══ دعوت پایانی ═══ */
 .finalCta {
   text-align: center;
-  padding: 84px 16px 30px;
+  padding: 96px 16px 40px;
 }
 
 .finalSmall {
   color: var(--color-primary);
   letter-spacing: 3px;
   font-size: 0.85rem;
-  margin-bottom: 12px;
+  margin-bottom: 8px;
 }
 
 .finalTitle {
@@ -371,7 +368,7 @@
   font-weight: 400;
   font-size: clamp(2.2rem, 7vw, 4rem);
   line-height: 1.35;
-  margin-bottom: 30px;
+  margin-bottom: 32px;
 }
 
 /* ═══ واکنش‌گرا ═══ */
@@ -379,9 +376,9 @@
   .hero {
     grid-template-columns: 1fr;
     min-height: auto;
-    padding-top: 28px;
-    padding-bottom: 18px;
-    gap: 22px;
+    padding-top: 32px;
+    padding-bottom: 24px;
+    gap: 24px;
     text-align: center;
   }
   .kicker {
@@ -390,20 +387,20 @@
   }
   .heroTagline {
     margin-inline: auto;
-    margin-bottom: 22px;
+    margin-bottom: 24px;
     font-size: 1.02rem;
   }
   .cta {
     justify-content: center;
   }
   .heroLocation {
-    margin-top: 14px;
+    margin-top: 16px;
   }
   .heroArt {
     order: -1;
   }
       .pillar {
-    padding: 20px 18px 22px;
+    padding: 24px 16px;
     display: flex;
     align-items: baseline;
     gap: 16px;
@@ -413,25 +410,25 @@
     margin-bottom: 0;
   }
   .pillarTitle {
-    margin-bottom: 2px;
+    margin-bottom: 4px;
   }
   .galleryHead {
     flex-direction: column;
     align-items: flex-start;
-    gap: 6px;
+    gap: 8px;
     margin-bottom: 16px;
   }
   .gallery {
     grid-template-columns: repeat(2, 1fr);
-    gap: 14px;
+    gap: 16px;
   }
   .archCaption {
     font-size: 0.78rem;
   }
   .manifesto {
-    padding: 46px 8px 40px;
+    padding: 64px 8px 48px;
   }
   .finalCta {
-    padding: 56px 10px 14px;
+    padding: 64px 10px 24px;
   }
 }

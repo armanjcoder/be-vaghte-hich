@@ -11,20 +11,19 @@
     bottom: 0;
     inset-inline: 0;
     z-index: 60;
-    padding: 6px 10px calc(6px + env(safe-area-inset-bottom, 0px));
+    padding: 8px 16px calc(8px + env(safe-area-inset-bottom, 0px));
     background: rgba(27, 19, 13, 0.85);
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
-    border-top: 1px solid var(--color-border);
   }
 
   .tab {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 2px;
-    padding: 6px 4px;
-    border-radius: 14px;
+    gap: 4px;
+    padding: 8px;
+    border-radius: 16px;
     color: var(--color-text-muted);
     transition: color 0.2s, background 0.2s, transform 0.15s;
     -webkit-tap-highlight-color: transparent;

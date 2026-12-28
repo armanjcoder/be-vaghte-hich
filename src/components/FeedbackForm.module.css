@@ -4,8 +4,8 @@
   position: relative;
   display: flex;
   flex-direction: column;
-  gap: 22px;
-  padding: 30px 30px 22px;
+  gap: 24px;
+  padding: 32px 32px 24px;
   background: var(--color-surface);
   border: 1px dashed var(--color-border-strong);
   border-radius: var(--radius);
@@ -33,8 +33,8 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  padding-bottom: 14px;
+  gap: 16px;
+  padding-bottom: 16px;
   border-bottom: 1px dashed var(--color-border-strong);
 }
 
@@ -67,7 +67,7 @@
 .input {
   font-family: var(--font);
   font-size: 1rem;
-  padding: 12px 14px;
+  padding: 16px;
   border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-sm);
   background: var(--color-bg-raised);
@@ -93,7 +93,7 @@
 .typeBtn {
   font-family: var(--font);
   font-size: 0.95rem;
-  padding: 9px 22px;
+  padding: 8px 16px;
   border-radius: 999px;
   border: 1px solid var(--color-border-strong);
   background: transparent;
@@ -129,8 +129,8 @@
 
 /* نوار بارکد پایین رسید */
 .barcode {
-  height: 34px;
-  margin-top: 4px;
+  height: 32px;
+  margin-top: 8px;
   background: repeating-linear-gradient(
     to right,
     var(--color-text) 0 2px,
@@ -151,27 +151,26 @@
   font-size: 0.7rem;
   letter-spacing: 4px;
   color: var(--color-text-muted);
-  margin-top: -8px;
 }
 
 @media (max-width: 640px) {
   .form {
-    padding: 22px 18px 16px;
-    gap: 18px;
+    padding: 24px 16px;
+    gap: 16px;
   }
   .form::before,
   .form::after {
     display: none;
   }
   .typeRow {
-    gap: 6px;
+    gap: 8px;
   }
   .typeBtn {
-    padding: 9px 16px;
+    padding: 8px 16px;
     font-size: 0.88rem;
   }
   .barcode {
-    height: 26px;
+    height: 24px;
   }
   .barcodeText {
     letter-spacing: 2px;
@@ -182,7 +181,7 @@
 /* حالت موفقیت — مهر «ثبت شد» */
 .success {
   max-width: 560px;
-  padding: 38px 30px 34px;
+  padding: 40px 32px;
   text-align: center;
   background: var(--color-surface);
   border: 1px dashed var(--color-border-strong);
@@ -191,12 +190,12 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
 }
 
 .successStamp {
-  width: 92px;
-  height: 92px;
+  width: 96px;
+  height: 96px;
   border-radius: 50%;
   border: 2.5px solid var(--color-success);
   color: var(--color-success);

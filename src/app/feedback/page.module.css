@@ -1,11 +1,14 @@
 .wrap {
   max-width: 640px;
   margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 }
 
 .kicker {
   color: var(--color-primary);
   letter-spacing: 4px;
   font-size: 0.82rem;
-  margin-top: 40px;
+  margin-top: 32px;
 }

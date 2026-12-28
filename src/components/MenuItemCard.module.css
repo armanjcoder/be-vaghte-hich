@@ -1,12 +1,12 @@
 .item:hover .leader {
-  border-bottom-color: rgba(217, 160, 91, 0.6);
+  border-bottom-color: rgba(185, 146, 99, 0.6);
 }
 
 .item {
-  padding: 14px 4px 16px;
+  padding: 16px 8px;
   border-bottom: 1px dashed var(--color-border);
   transition: background 0.2s, transform 0.2s;
-  border-radius: 10px;
+  border-radius: 8px;
 }
 
 .item:active {
@@ -20,7 +20,7 @@
 .line {
   display: flex;
   align-items: baseline;
-  gap: 10px;
+  gap: 8px;
 }
 
 .name {
@@ -47,7 +47,7 @@
 .desc {
   color: var(--color-text-muted);
   font-size: 0.88rem;
-  margin-top: 2px;
+  margin-top: 4px;
   max-width: 90%;
 }
 
@@ -55,7 +55,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  margin-top: 6px;
+  margin-top: 8px;
   min-height: 4px;
 }
 
@@ -70,10 +70,10 @@
 
 .unavailableStamp {
   font-size: 0.72rem;
-  color: #e0785f;
-  border: 1px solid rgba(224, 120, 95, 0.5);
-  border-radius: 4px;
-  padding: 1px 10px;
+  color: var(--color-error);
+  border: 1px solid rgba(216, 115, 79, 0.5);
+  border-radius: 8px;
+  padding: 2px 8px;
   transform: rotate(-3deg);
   letter-spacing: 1px;
 }
