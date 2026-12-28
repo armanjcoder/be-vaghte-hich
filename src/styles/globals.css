@@ -99,7 +99,7 @@ a {
   width: 100%;
   max-width: var(--max-width);
   margin: 0 auto;
-  padding: 0 22px;
+  padding: 0 24px;
   flex: 1;
 }
 
@@ -229,7 +229,7 @@ a {
     -webkit-overflow-scrolling: touch;
     overscroll-behavior-x: contain;
     scroll-snap-type: x mandatory;
-    padding-inline: 2px;
+    padding-inline: 4px;
   }
 
   .quick-nav-scroll::-webkit-scrollbar {

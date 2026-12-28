@@ -155,7 +155,7 @@
 }
 
 .tickerTrack {
-  direction: ltr;
+  direction: rtl;
   display: inline-flex;
   gap: 0;
   animation: tickerMove 42s linear infinite;
@@ -410,18 +410,26 @@
   .heroArt {
     order: -1;
   }
-      .pillar {
-    padding: 24px 16px;
-    display: flex;
-    align-items: baseline;
+  .pillars {
+    grid-template-columns: 1fr;
     gap: 16px;
+    margin-bottom: 48px;
+  }
+  .pillar {
+    padding: 24px 16px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 16px;
+    row-gap: 4px;
+    align-items: baseline;
   }
   .pillarNum {
+    grid-row: 1 / span 2;
     font-size: 20px;
     margin-bottom: 0;
   }
   .pillarTitle {
-    margin-bottom: 4px;
+    margin-bottom: 0;
   }
   .galleryHead {
     flex-direction: column;
@@ -436,10 +444,13 @@
   .archCaption {
     font-size: 16px;
   }
+  .finalTitle {
+    font-size: 28px;
+  }
   .manifesto {
     padding: 64px 8px 48px;
   }
   .finalCta {
-    padding: 64px 10px 24px;
+    padding: 64px 8px 24px;
   }
 }

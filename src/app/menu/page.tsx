@@ -23,7 +23,7 @@ export default function MenuPage() {
       <nav className={`${styles.quickNav} quick-nav-scroll`} aria-label="دسته‌های منو">
         {categories.map((c) => (
           <a key={c.id} href={`#${c.id}`} className={styles.chip}>
-            {c.icon && <span aria-hidden="true">{c.icon}</span>} {c.title}
+            {c.icon && <span aria-hidden="true">{c.icon}</span>}{c.title}
           </a>
         ))}
       </nav>
