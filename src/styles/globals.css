@@ -1,40 +1,41 @@
 /* ============================================================
-   تم سایت کافه «به وقت هیچ» — «شب‌های مکث»
-   هویت: گرم، تاریک، شاعرانه؛ معماری ایرانی (طاق)، تایپوگرافی درشت
-   تغییر هویت بصری = ویرایش همین فایل (CSS Variables)
+   تم سایت کافه «به وقت هیچ» — «کاه‌گلِ مسجد جامع»
+   همیشه تیره؛ تغییر هویت بصری = ویرایش همین فایل
+   هیچ رنگی داخل کامپوننت‌ها هاردکد نشده است.
    ============================================================ */
 
 :root {
-  /* پالت «شب‌های مکث» */
-  --color-bg: #1b130d;               /* قهوه‌ای-مشکی گرم (پس‌زمینه) */
-  --color-bg-raised: #201712;        /* لایه بالاتر پس‌زمینه */
+  /* پالت کاه‌گلی تیره */
+  --color-bg: #1b130d;               /* کاه‌گل تیره — پس‌زمینه */
+  --color-bg-raised: #201712;        /* لایهٔ بالاتر پس‌زمینه */
   --color-surface: #261c15;          /* کارت‌ها */
   --color-surface-2: #2e231b;        /* کارت‌های برجسته‌تر */
-  --color-text: #e6d9c6;             /* کرم گرم (متن اصلی) */
-  --color-text-muted: #a08b76;       /* متن کم‌رنگ */
-  --color-primary: #b99263;          /* زعفرانی طلایی */
-  --color-primary-strong: #cfb183;   /* زعفرانی روشن (hover) */
-  --color-primary-contrast: #241505; /* متن روی زعفرانی */
-  --color-secondary: #a8673a;        /* سفالی/اخرایی */
-  --color-moss: #8fa07a;             /* سبز زیتونی ملایم */
-  --color-border: rgba(242, 231, 216, 0.12);   /* خط مویین کرمی */
-  --color-border-strong: rgba(242, 231, 216, 0.22);
-  --color-placeholder: #241a13;      /* جای عکس */
-  --color-unavailable: #6f6459;      /* ناموجود */
-  --color-success: #7fb086;
-  --color-error: #e0785f;
+  --color-text: #e6d9c6;             /* کرم مات */
+  --color-text-muted: #a08b76;       /* کاه‌گلی کم‌رنگ */
+  --color-primary: #b99263;          /* طلای خاکی */
+  --color-primary-strong: #cfb183;   /* کاه‌گل روشن (hover) */
+  --color-primary-contrast: #1d130a; /* متن روی اکسنت */
+  --color-secondary: #a8673a;        /* اخرایی سوخته */
+  --color-moss: #7c8862;             /* سبز خشکِ باغ ایرانی */
+  --color-border: rgba(230, 217, 198, 0.10);
+  --color-border-strong: rgba(230, 217, 198, 0.18);
+  --color-placeholder: #241a13;
+  --color-unavailable: #6c6055;
+  --color-success: #82a06f;
+  --color-error: #d8734f;
 
   /* فرم و فاصله */
   --radius: 22px;
-  --radius-arch: 50% 50% 0 0 / 32% 32% 0 0;  /* طاق ایرانی */
+  --radius-arch: 50% 50% 0 0 / 32% 32% 0 0;
   --radius-sm: 12px;
   --shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
   --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.35);
   --max-width: 1160px;
 
   /* فونت‌ها */
-  --font-display: "Lalezar", "Vazirmatn", system-ui, sans-serif;  /* عناوین درشت */
+  --font-display: "Lalezar", "Vazirmatn", system-ui, sans-serif;
   --font: "Vazirmatn", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-nastaliq: "Gulzar", "Vazirmatn", serif;
 }
 
 * {
@@ -49,24 +50,22 @@ html {
 }
 
 body {
-  overflow-x: clip;
-
-body {
   font-family: var(--font);
-  background: var(--color-bg);
+  overflow-x: clip;
+  background-color: var(--color-bg);
+  /* هاله‌های نوری بسیار خاموش — فضای تاریک کاهگلی */
+  background-image:
+    radial-gradient(1100px 650px at 85% -10%, rgba(185, 146, 99, 0.09), transparent 60%),
+    radial-gradient(900px 600px at -10% 30%, rgba(168, 103, 58, 0.07), transparent 55%),
+    radial-gradient(1000px 800px at 50% 115%, rgba(124, 136, 98, 0.05), transparent 55%);
   color: var(--color-text);
   line-height: 1.85;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  /* هاله‌های نوری خاموش و کاه‌گلی — فضای تاریک کاهگلی */
-  background-image:
-    radial-gradient(1100px 650px at 85% -10%, rgba(185, 146, 99, 0.09), transparent 60%),
-    radial-gradient(900px 600px at -10% 30%, rgba(168, 103, 58, 0.07), transparent 55%),
-    radial-gradient(1000px 800px at 50% 115%, rgba(124, 136, 98, 0.05), transparent 55%);
 }
 
-/* بافت دانه‌ای (grain) روی کل صفحه */
+/* بافت دانه‌ای روی کل صفحه */
 body::after {
   content: "";
   position: fixed;
@@ -96,7 +95,6 @@ a {
   font-weight: 400;
   line-height: 1.15;
   margin: 40px 0 6px;
-  letter-spacing: 0;
 }
 
 .page-subtitle {
@@ -105,25 +103,7 @@ a {
   font-size: 1.05rem;
 }
 
-/* خط تزیینی نقطه‌چین با ستارهٔ ایرانی */
-.ornament {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  color: var(--color-primary);
-  opacity: 0.9;
-  margin: 18px 0;
-}
-
-.ornament::before,
-.ornament::after {
-  content: "";
-  flex: 1;
-  height: 1px;
-  background: linear-gradient(to left, transparent, var(--color-border-strong), transparent);
-}
-
-/* دکمهٔ «مهر» */
+/* ═══ دکمهٔ «مهر» ═══ */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -137,14 +117,37 @@ a {
   font-weight: 800;
   border: none;
   cursor: pointer;
+  position: relative;
+  overflow: hidden;
   transition: transform 0.15s, background 0.2s, box-shadow 0.2s;
-  box-shadow: 0 12px 30px rgba(217, 160, 91, 0.22);
+  box-shadow: 0 12px 30px rgba(185, 146, 99, 0.18);
+}
+
+/* روبش نوری هنگام هاور */
+.btn::after {
+  content: "";
+  position: absolute;
+  top: -30%;
+  bottom: -30%;
+  width: 45%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+  transform: translateX(180%) skewX(-20deg);
+  transition: transform 0.75s ease;
+  pointer-events: none;
+}
+
+.btn:hover::after {
+  transform: translateX(-220%) skewX(-20deg);
 }
 
 .btn:hover {
   background: var(--color-primary-strong);
   color: var(--color-primary-contrast);
   transform: translateY(-2px);
+}
+
+.btn:active {
+  transform: translateY(0) scale(0.96);
 }
 
 .btn-secondary {
@@ -155,10 +158,9 @@ a {
 }
 
 .btn-secondary:hover {
-  background: rgba(242, 231, 216, 0.06);
+  background: rgba(230, 217, 198, 0.06);
   color: var(--color-primary-strong);
   border-color: var(--color-primary);
-  transform: translateY(-2px);
 }
 
 :focus-visible {
@@ -172,7 +174,7 @@ a {
   color: var(--color-primary-contrast);
 }
 
-/* ═══ انیمیشن‌ها و نمایان‌سازی ═══ */
+/* ═══ نمایان‌سازی هنگام اسکرول ═══ */
 .reveal {
   opacity: 0;
   transform: translateY(34px) scale(0.98);
@@ -190,18 +192,13 @@ a {
   filter: blur(0);
 }
 
-.btn:active {
-  transform: translateY(0) scale(0.96);
-}
-
-/* ═══ موبایل‌محوری (۹۹٪ کاربران) ═══ */
+/* ═══ موبایل ═══ */
 @media (max-width: 860px) {
   .container {
     padding: 0 16px;
   }
 
   body {
-    /* فضا برای نوار تب پایین + safe-area */
     padding-bottom: calc(66px + env(safe-area-inset-bottom, 0px));
   }
 
@@ -209,7 +206,6 @@ a {
     margin-top: 28px;
   }
 
-  /* اسکرول نرم ناوبری سریع منو */
   .quick-nav-scroll {
     overflow-x: auto;
     flex-wrap: nowrap !important;
@@ -229,7 +225,7 @@ a {
   }
 }
 
-/* کاهش حرکت — احترام به prefers-reduced-motion */
+/* احترام به prefers-reduced-motion */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

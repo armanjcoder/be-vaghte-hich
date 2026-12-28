@@ -43,8 +43,8 @@ export default function SignLogo() {
         <circle cx="150" cy="139" r="5.2" fill="#1f2647" />
 
         {/* نوشته به نستعلیق */}
-        <text x="150" y="203" textAnchor="middle" fontSize="42" fill="#1f2647" fontFamily="'Gulzar','Vazirmatn',serif">به وقت</text>
-        <text x="150" y="243" textAnchor="middle" fontSize="34" fill="#1f2647" fontFamily="'Gulzar','Vazirmatn',serif">هیچ</text>
+        <text x="150" y="204" textAnchor="middle" fontSize="46" fill="#1f2647" fontFamily="'Gulzar','Vazirmatn',serif">به وقت</text>
+        <text x="150" y="247" textAnchor="middle" fontSize="38" fill="#1f2647" fontFamily="'Gulzar','Vazirmatn',serif">هیچ</text>
       </svg>
     </div>
   );
