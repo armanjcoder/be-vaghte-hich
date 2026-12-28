@@ -1,0 +1,132 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(27, 19, 13, 0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.scrollProgress {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2.5px;
+  background: linear-gradient(to left, #cfb183, #a8673a);
+  transform-origin: right center;
+  transition: transform 0.12s linear;
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--color-text);
+}
+
+.logoBadge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 54px;
+  border-radius: var(--radius-arch);
+  background: linear-gradient(180deg, rgba(217, 160, 91, 0.22), rgba(217, 160, 91, 0.06));
+  border: 1px solid rgba(217, 160, 91, 0.45);
+  color: var(--color-primary);
+  transition: transform 0.25s;
+}
+
+.brand:hover .logoBadge {
+  transform: translateY(-3px) scale(1.03);
+}
+
+.logoMark {
+  display: block;
+}
+
+.brandText {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.3;
+}
+
+.logo {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  color: var(--color-text);
+}
+
+.logoSub {
+  font-size: 0.68rem;
+  color: var(--color-text-muted);
+  letter-spacing: 2px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav a {
+  color: var(--color-text-muted);
+  font-weight: 500;
+  font-size: 0.98rem;
+  position: relative;
+  padding: 6px 2px;
+  transition: color 0.2s;
+}
+
+.nav a::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  inset-inline: 0;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--color-primary);
+  transform: scaleX(0);
+  transition: transform 0.25s;
+}
+
+.nav a:hover {
+  color: var(--color-primary-strong);
+}
+
+.nav a:hover::after {
+  transform: scaleX(0.55);
+}
+
+.navActive {
+  color: var(--color-primary-strong) !important;
+}
+
+.navActive::after {
+  transform: scaleX(1) !important;
+}
+
+/* موبایل: ناوبری پایینی جایگزین می‌شود */
+@media (max-width: 860px) {
+  .nav {
+    display: none;
+  }
+  .logoSub {
+    display: none;
+  }
+  .inner {
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+}

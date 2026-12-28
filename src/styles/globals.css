@@ -1,0 +1,251 @@
+/* ============================================================
+   تم سایت کافه «به وقت هیچ» — «شب‌های مکث»
+   هویت: گرم، تاریک، شاعرانه؛ معماری ایرانی (طاق)، تایپوگرافی درشت
+   تغییر هویت بصری = ویرایش همین فایل (CSS Variables)
+   ============================================================ */
+
+:root {
+  /* پالت «شب‌های مکث» */
+  --color-bg: #1b130d;               /* قهوه‌ای-مشکی گرم (پس‌زمینه) */
+  --color-bg-raised: #201712;        /* لایه بالاتر پس‌زمینه */
+  --color-surface: #261c15;          /* کارت‌ها */
+  --color-surface-2: #2e231b;        /* کارت‌های برجسته‌تر */
+  --color-text: #e6d9c6;             /* کرم گرم (متن اصلی) */
+  --color-text-muted: #a08b76;       /* متن کم‌رنگ */
+  --color-primary: #b99263;          /* زعفرانی طلایی */
+  --color-primary-strong: #cfb183;   /* زعفرانی روشن (hover) */
+  --color-primary-contrast: #241505; /* متن روی زعفرانی */
+  --color-secondary: #a8673a;        /* سفالی/اخرایی */
+  --color-moss: #8fa07a;             /* سبز زیتونی ملایم */
+  --color-border: rgba(242, 231, 216, 0.12);   /* خط مویین کرمی */
+  --color-border-strong: rgba(242, 231, 216, 0.22);
+  --color-placeholder: #241a13;      /* جای عکس */
+  --color-unavailable: #6f6459;      /* ناموجود */
+  --color-success: #7fb086;
+  --color-error: #e0785f;
+
+  /* فرم و فاصله */
+  --radius: 22px;
+  --radius-arch: 50% 50% 0 0 / 32% 32% 0 0;  /* طاق ایرانی */
+  --radius-sm: 12px;
+  --shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+  --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.35);
+  --max-width: 1160px;
+
+  /* فونت‌ها */
+  --font-display: "Lalezar", "Vazirmatn", system-ui, sans-serif;  /* عناوین درشت */
+  --font: "Vazirmatn", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  overflow-x: clip;
+
+body {
+  font-family: var(--font);
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.85;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  /* هاله‌های نوری خاموش و کاه‌گلی — فضای تاریک کاهگلی */
+  background-image:
+    radial-gradient(1100px 650px at 85% -10%, rgba(185, 146, 99, 0.09), transparent 60%),
+    radial-gradient(900px 600px at -10% 30%, rgba(168, 103, 58, 0.07), transparent 55%),
+    radial-gradient(1000px 800px at 50% 115%, rgba(124, 136, 98, 0.05), transparent 55%);
+}
+
+/* بافت دانه‌ای (grain) روی کل صفحه */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 999;
+  opacity: 0.05;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 22px;
+  flex: 1;
+}
+
+.page-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  font-weight: 400;
+  line-height: 1.15;
+  margin: 40px 0 6px;
+  letter-spacing: 0;
+}
+
+.page-subtitle {
+  color: var(--color-text-muted);
+  margin-bottom: 30px;
+  font-size: 1.05rem;
+}
+
+/* خط تزیینی نقطه‌چین با ستارهٔ ایرانی */
+.ornament {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--color-primary);
+  opacity: 0.9;
+  margin: 18px 0;
+}
+
+.ornament::before,
+.ornament::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to left, transparent, var(--color-border-strong), transparent);
+}
+
+/* دکمهٔ «مهر» */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--color-primary);
+  color: var(--color-primary-contrast);
+  padding: 14px 30px;
+  border-radius: 999px;
+  font-family: var(--font);
+  font-size: 1rem;
+  font-weight: 800;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.15s, background 0.2s, box-shadow 0.2s;
+  box-shadow: 0 12px 30px rgba(217, 160, 91, 0.22);
+}
+
+.btn:hover {
+  background: var(--color-primary-strong);
+  color: var(--color-primary-contrast);
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--color-text);
+  border: 1px solid var(--color-border-strong);
+  box-shadow: none;
+}
+
+.btn-secondary:hover {
+  background: rgba(242, 231, 216, 0.06);
+  color: var(--color-primary-strong);
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary-strong);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+::selection {
+  background: var(--color-primary);
+  color: var(--color-primary-contrast);
+}
+
+/* ═══ انیمیشن‌ها و نمایان‌سازی ═══ */
+.reveal {
+  opacity: 0;
+  transform: translateY(34px) scale(0.98);
+  filter: blur(6px);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.7s ease;
+  will-change: opacity, transform, filter;
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  filter: blur(0);
+}
+
+.btn:active {
+  transform: translateY(0) scale(0.96);
+}
+
+/* ═══ موبایل‌محوری (۹۹٪ کاربران) ═══ */
+@media (max-width: 860px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  body {
+    /* فضا برای نوار تب پایین + safe-area */
+    padding-bottom: calc(66px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .page-title {
+    margin-top: 28px;
+  }
+
+  /* اسکرول نرم ناوبری سریع منو */
+  .quick-nav-scroll {
+    overflow-x: auto;
+    flex-wrap: nowrap !important;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x mandatory;
+    padding-inline: 2px;
+  }
+
+  .quick-nav-scroll::-webkit-scrollbar {
+    display: none;
+  }
+
+  .quick-nav-scroll > * {
+    scroll-snap-align: start;
+    flex-shrink: 0;
+  }
+}
+
+/* کاهش حرکت — احترام به prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001s !important;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}

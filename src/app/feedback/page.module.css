@@ -1,0 +1,11 @@
+.wrap {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.kicker {
+  color: var(--color-primary);
+  letter-spacing: 4px;
+  font-size: 0.82rem;
+  margin-top: 40px;
+}

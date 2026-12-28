@@ -1,0 +1,27 @@
+{
+  "name": "be-vaghte-hich",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@fontsource/gulzar": "^6.0.0",
+    "@fontsource/lalezar": "^6.0.1",
+    "@fontsource/vazirmatn": "^5.1.0",
+    "next": "^16.5.3",
+    "nodemailer": "^11.4.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/node": "^20.14.0",
+    "@types/nodemailer": "^6.4.15",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^5.5.0"
+  }
+}

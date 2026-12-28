@@ -1,0 +1,229 @@
+{
+  "_note": "داده‌های نمونه — با منوی واقعی کافه جایگزین کنید. برای ویرایش منو فقط همین فایل را تغییر دهید (رجوع به SPEC.md بخش ۴ و ۸).",
+  "categories": [
+    {
+      "id": "coffee",
+      "title": "قهوه",
+      "icon": "☕",
+      "items": [
+        {
+          "id": "espresso",
+          "name": "اسپرسو",
+          "description": "قهوه خالص و غلیظ",
+          "price": 45000,
+          "image": "",
+          "available": true,
+          "tags": ["داغ"]
+        },
+        {
+          "id": "americano",
+          "name": "آمریکانو",
+          "description": "اسپرسو با آب داغ",
+          "price": 55000,
+          "image": "",
+          "available": true,
+          "tags": ["داغ"]
+        },
+        {
+          "id": "latte",
+          "name": "لاته",
+          "description": "اسپرسو با شیر بخار دیده",
+          "price": 65000,
+          "image": "",
+          "available": true,
+          "tags": ["داغ", "شیر"]
+        },
+        {
+          "id": "cappuccino",
+          "name": "کاپوچینو",
+          "description": "اسپرسو، شیر و فوم",
+          "price": 65000,
+          "image": "",
+          "available": true,
+          "tags": ["داغ", "شیر"]
+        },
+        {
+          "id": "mocha",
+          "name": "موکا",
+          "description": "اسپرسو با شکلات و شیر",
+          "price": 75000,
+          "image": "",
+          "available": false,
+          "tags": ["داغ", "شیر"]
+        },
+        {
+          "id": "ice-latte",
+          "name": "آیس لاته",
+          "description": "لاته سرد با یخ",
+          "price": 70000,
+          "image": "",
+          "available": true,
+          "tags": ["سرد", "شیر"]
+        }
+      ]
+    },
+    {
+      "id": "hot-drinks",
+      "title": "نوشیدنی گرم",
+      "icon": "🍵",
+      "items": [
+        {
+          "id": "masala-tea",
+          "name": "چای ماسالا",
+          "description": "چای با ادویه‌های هندی",
+          "price": 60000,
+          "image": "",
+          "available": true,
+          "tags": ["داغ"]
+        },
+        {
+          "id": "hot-chocolate",
+          "name": "هات چاکلت",
+          "description": "شکلات داغ با خامه",
+          "price": 70000,
+          "image": "",
+          "available": true,
+          "tags": ["داغ"]
+        },
+        {
+          "id": "herbal-tea",
+          "name": "دمنوش گل گاوزبان",
+          "description": "دمنوش گیاهی تازه",
+          "price": 55000,
+          "image": "",
+          "available": true,
+          "tags": ["داغ"]
+        }
+      ]
+    },
+    {
+      "id": "cold-drinks",
+      "title": "نوشیدنی سرد",
+      "icon": "🧃",
+      "items": [
+        {
+          "id": "ice-americano",
+          "name": "آیس آمریکانو",
+          "description": "آمریکانو سرد با یخ",
+          "price": 65000,
+          "image": "",
+          "available": true,
+          "tags": ["سرد"]
+        },
+        {
+          "id": "mojito",
+          "name": "موهیتو",
+          "description": "نعناع، لیمو و سودا",
+          "price": 80000,
+          "image": "",
+          "available": true,
+          "tags": ["سرد"]
+        },
+        {
+          "id": "strawberry-smoothie",
+          "name": "اسموتی توت‌فرنگی",
+          "description": "توت‌فرنگی تازه و ماست",
+          "price": 85000,
+          "image": "",
+          "available": true,
+          "tags": ["سرد"]
+        },
+        {
+          "id": "nutella-shake",
+          "name": "شیک نوتلا",
+          "description": "شیک شکلات و فندق",
+          "price": 90000,
+          "image": "",
+          "available": true,
+          "tags": ["سرد"]
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "دسر و کیک",
+      "icon": "🍰",
+      "items": [
+        {
+          "id": "cheesecake",
+          "name": "چیزکیک نیویورکی",
+          "description": "با سس توت‌فرنگی",
+          "price": 95000,
+          "image": "",
+          "available": true,
+          "tags": ["کیک"]
+        },
+        {
+          "id": "tiramisu",
+          "name": "تیرامیسو",
+          "description": "دسر ایتالیایی با قهوه",
+          "price": 90000,
+          "image": "",
+          "available": true,
+          "tags": ["دسر"]
+        },
+        {
+          "id": "brownie",
+          "name": "براونی شکلات",
+          "description": "براونی گرم با مغز گردو",
+          "price": 75000,
+          "image": "",
+          "available": true,
+          "tags": ["دسر"]
+        },
+        {
+          "id": "croissant",
+          "name": "کروسان کره‌ای",
+          "description": "کروسان تازه روزانه",
+          "price": 65000,
+          "image": "",
+          "available": true,
+          "tags": ["صبحانه"]
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "غذا و میان‌وعده",
+      "icon": "🥪",
+      "items": [
+        {
+          "id": "grilled-chicken-sandwich",
+          "name": "ساندویچ مرغ گریل",
+          "description": "مرغ گریل با سس مخصوص",
+          "price": 110000,
+          "image": "",
+          "available": true,
+          "tags": ["غذا"]
+        },
+        {
+          "id": "alfredo-pasta",
+          "name": "پاستا آلفردو",
+          "description": "پاستا با سس آلفردو و مرغ",
+          "price": 130000,
+          "image": "",
+          "available": true,
+          "tags": ["غذا"]
+        },
+        {
+          "id": "caesar-salad",
+          "name": "سالاد سزار",
+          "description": "سالاد سزار با مرغ",
+          "price": 95000,
+          "image": "",
+          "available": true,
+          "tags": ["غذا"]
+        },
+        {
+          "id": "fries",
+          "name": "سیب‌زمینی سرخ‌کرده",
+          "description": "با سس کچاپ و مایونز",
+          "price": 55000,
+          "image": "",
+          "available": true,
+          "tags": ["میان‌وعده"]
+        }
+      ]
+    }
+  ]
+}

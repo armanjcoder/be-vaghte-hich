@@ -1,0 +1,38 @@
+.signWrap {
+  position: relative;
+  width: min(300px, 72vw);
+  aspect-ratio: 1;
+}
+
+/* حلقهٔ چرخان دور تابلو */
+.ring {
+  position: absolute;
+  inset: 0;
+  animation: ringSpin 36s linear infinite;
+  opacity: 0.9;
+}
+
+@keyframes ringSpin {
+  to { transform: rotate(360deg); }
+}
+
+/* خود دایرهٔ تابلو با هالهٔ نوری */
+.sign {
+  position: absolute;
+  inset: 13.5%;
+  width: 73%;
+  height: 73%;
+  animation: signFloat 7s ease-in-out infinite;
+  filter:
+    drop-shadow(0 0 34px rgba(196, 214, 255, 0.38))
+    drop-shadow(0 18px 44px rgba(0, 0, 0, 0.55));
+}
+
+@keyframes signFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ring, .sign { animation: none; }
+}

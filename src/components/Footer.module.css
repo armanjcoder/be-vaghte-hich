@@ -1,0 +1,74 @@
+.footer {
+  margin-top: 72px;
+  border-top: 1px solid var(--color-border);
+  background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.35));
+  padding: 44px 20px 28px;
+  text-align: center;
+}
+
+.archRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  max-width: 520px;
+  margin: 0 auto 26px;
+}
+
+.archLine {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to left, transparent, rgba(217, 160, 91, 0.6), transparent);
+}
+
+.star {
+  color: var(--color-primary);
+  font-size: 1.4rem;
+}
+
+.wordmark {
+  font-family: 'Gulzar','Vazirmatn',serif;
+  font-size: clamp(2.4rem, 8vw, 4.2rem);
+  line-height: 1.2;
+  color: transparent;
+  background: linear-gradient(180deg, #e6d9c6 30%, rgba(242, 231, 216, 0.25));
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.location {
+  color: var(--color-primary);
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  margin: 4px 0 18px;
+}
+
+.poem {
+  font-size: 1.02rem;
+  color: var(--color-text-muted);
+  line-height: 2.1;
+}
+
+.poemAuthor {
+  color: var(--color-primary);
+  font-size: 0.85rem;
+  margin-top: 6px;
+  letter-spacing: 1px;
+}
+
+.metaRow {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 22px;
+}
+
+.dot {
+  color: var(--color-primary);
+}
+
+.copy {
+  margin-top: 8px;
+  color: rgba(168, 149, 132, 0.7);
+  font-size: 0.8rem;
+}

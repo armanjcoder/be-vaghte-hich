@@ -1,0 +1,43 @@
+.fab {
+  position: fixed;
+  z-index: 55;
+  bottom: 26px;
+  inset-inline-end: 22px;
+  width: 52px;
+  height: 58px;
+  border: 1px solid rgba(185, 146, 99, 0.5);
+  border-radius: 50% 50% 0 0 / 42% 42% 0 0;
+  background: rgba(38, 28, 21, 0.85);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: var(--color-primary);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 4px;
+  opacity: 0;
+  transform: translateY(16px) scale(0.8);
+  pointer-events: none;
+  transition: opacity 0.3s, transform 0.35s cubic-bezier(0.22, 1.4, 0.36, 1), color 0.2s, border-color 0.2s;
+}
+
+.fab:hover {
+  color: var(--color-primary-strong);
+  border-color: var(--color-primary);
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+@media (max-width: 860px) {
+  .fab {
+    bottom: calc(76px + env(safe-area-inset-bottom, 0px));
+    inset-inline-end: 16px;
+    width: 46px;
+    height: 52px;
+  }
+}

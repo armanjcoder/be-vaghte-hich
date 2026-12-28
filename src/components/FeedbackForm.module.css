@@ -1,0 +1,221 @@
+/* فرم «رسید مکث» — کارت رسید کافه با برش‌های نیم‌دایره‌ای */
+
+.form {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding: 30px 30px 22px;
+  background: var(--color-surface);
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+}
+
+/* برش‌های رسید (دو نیم‌دایرهٔ کناری) */
+.form::before,
+.form::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--color-bg);
+  border: 1px dashed var(--color-border-strong);
+  transform: translateY(-50%);
+}
+
+.form::before { right: -14px; border-left-color: transparent; }
+.form::after { left: -14px; border-right-color: transparent; }
+
+.ticketHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 14px;
+  border-bottom: 1px dashed var(--color-border-strong);
+}
+
+.ticketTitle {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 1.15rem;
+  color: var(--color-primary);
+}
+
+.ticketNo {
+  font-size: 0.72rem;
+  color: var(--color-text-muted);
+  letter-spacing: 2px;
+  white-space: nowrap;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.field label {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  letter-spacing: 0.5px;
+}
+
+.input {
+  font-family: var(--font);
+  font-size: 1rem;
+  padding: 12px 14px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg-raised);
+  color: var(--color-text);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input::placeholder {
+  color: rgba(168, 149, 132, 0.6);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(217, 160, 91, 0.18);
+}
+
+.typeRow {
+  display: flex;
+  gap: 8px;
+}
+
+.typeBtn {
+  font-family: var(--font);
+  font-size: 0.95rem;
+  padding: 9px 22px;
+  border-radius: 999px;
+  border: 1px solid var(--color-border-strong);
+  background: transparent;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  transition: all 0.18s;
+}
+
+.typeBtn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary-strong);
+}
+
+.typeActive {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-primary-contrast);
+  font-weight: 800;
+}
+
+.error {
+  color: var(--color-error);
+  font-size: 0.92rem;
+  animation: shake 0.45s cubic-bezier(0.36, 0.07, 0.19, 0.97);
+}
+
+@keyframes shake {
+  10%, 90% { transform: translateX(-1px); }
+  20%, 80% { transform: translateX(2px); }
+  30%, 50%, 70% { transform: translateX(-4px); }
+  40%, 60% { transform: translateX(4px); }
+}
+
+/* نوار بارکد پایین رسید */
+.barcode {
+  height: 34px;
+  margin-top: 4px;
+  background: repeating-linear-gradient(
+    to right,
+    var(--color-text) 0 2px,
+    transparent 2px 5px,
+    var(--color-text) 5px 9px,
+    transparent 9px 11px,
+    var(--color-text) 11px 12px,
+    transparent 12px 16px,
+    var(--color-text) 16px 18px,
+    transparent 18px 22px
+  );
+  opacity: 0.35;
+  border-radius: 4px;
+}
+
+.barcodeText {
+  text-align: center;
+  font-size: 0.7rem;
+  letter-spacing: 4px;
+  color: var(--color-text-muted);
+  margin-top: -8px;
+}
+
+@media (max-width: 640px) {
+  .form {
+    padding: 22px 18px 16px;
+    gap: 18px;
+  }
+  .form::before,
+  .form::after {
+    display: none;
+  }
+  .typeRow {
+    gap: 6px;
+  }
+  .typeBtn {
+    padding: 9px 16px;
+    font-size: 0.88rem;
+  }
+  .barcode {
+    height: 26px;
+  }
+  .barcodeText {
+    letter-spacing: 2px;
+    font-size: 0.62rem;
+  }
+}
+
+/* حالت موفقیت — مهر «ثبت شد» */
+.success {
+  max-width: 560px;
+  padding: 38px 30px 34px;
+  text-align: center;
+  background: var(--color-surface);
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.successStamp {
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  border: 2.5px solid var(--color-success);
+  color: var(--color-success);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  transform: rotate(-8deg);
+  animation: stampIn 0.4s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+@keyframes stampIn {
+  from { transform: rotate(-8deg) scale(1.6); opacity: 0; }
+  to { transform: rotate(-8deg) scale(1); opacity: 1; }
+}
+
+.successTitle {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 1.5rem;
+}
