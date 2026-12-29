@@ -22,7 +22,9 @@ export default function FeedbackForm() {
     setErrorMsg("");
 
     try {
-      const res = await fetch("/api/feedback", {
+      const endpoint =
+        process.env.NEXT_PUBLIC_FEEDBACK_ENDPOINT || "/api/feedback";
+      const res = await fetch(endpoint, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ name, type, rating, message }),
