@@ -9,7 +9,7 @@ export interface MenuItem {
   id: string;
   name: string;
   description?: string;
-  /** قیمت به تومان */
+  /** قیمت به تومن */
   price: number;
   /** مسیر عکس (اختیاری) — مثل "/images/menu/espresso.jpg" */
   image?: string;

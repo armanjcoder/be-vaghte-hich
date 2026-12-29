@@ -52,7 +52,7 @@
 ## روش کار: Spec-Driven Development
 
 1. **SPEC.md** همیشه قبل/همراه هر تغییر محدوده به‌روز می‌شود (نسخه، roadmap، مدل داده‌ها).
-2. مدل دادهٔ منو: `categories[] → items[]` با `id/name/description/price(تومان)/image/available/tags`. `available:false` = ناموجود (مهر قرمز). قیمت با `src/lib/format.ts` به ارقام فارسی + «تومان» قالب می‌شود.
+2. مدل دادهٔ منو: `categories[] → items[]` با `id/name/description/price(تومن)/image/available/tags`. `available:false` = ناموجود (مهر قرمز). قیمت با `src/lib/format.ts` به ارقام فارسی + «تومن» قالب می‌شود.
 3. نظرها: `POST /api/feedback` → اعتبارسنجی (امتیاز ۱–۱۰، نوع ∈ {نظر، پیشنهاد، انتقاد}، پیام اجباری) → ذخیرهٔ SQLite → تلاش برای ارسال ایمیل (اختیاری).
 4. تغییرات تم فقط در `globals.css`؛ تغییرات منو/گالری فقط در JSONها.
 

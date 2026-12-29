@@ -6,16 +6,24 @@ import { usePathname } from "next/navigation";
 import { site } from "@/lib/site";
 import styles from "./Header.module.css";
 
-/** آرم طاقی «به وقت هیچ» — طاق ایرانی + فنجان و نور */
+/** سربرگ «به وقت هیچ» — لوگوی تابلو + نام که هنگام اسکرول فید می‌شود */
 export default function Header() {
   const pathname = usePathname();
   const [progress, setProgress] = useState(0);
+  const [showBrand, setShowBrand] = useState(false);
 
   useEffect(() => {
     const onScroll = () => {
       const doc = document.documentElement;
       const max = doc.scrollHeight - doc.clientHeight;
       setProgress(max > 0 ? Math.min(1, doc.scrollTop / max) : 0);
+      // نام کافه وقتی ظاهر شود که متن هیرو از زیر هدر رد شده باشد
+      // (تقریباً وقتی دکمه‌های هیرو به بالای صفحه می‌رسند)
+      const cta = document.getElementById("hero-cta");
+      const threshold = cta
+        ? cta.offsetTop - 88
+        : window.innerHeight * 0.45;
+      setShowBrand(doc.scrollTop > threshold);
     };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
@@ -46,7 +54,10 @@ export default function Header() {
             height={44}
             className={styles.logoImg}
           />
-          <span className={styles.brandText}>
+          <span
+            className={`${styles.brandText} ${showBrand ? styles.brandVisible : ""}`}
+            aria-hidden={!showBrand}
+          >
             <span className={styles.logo}>{site.name}</span>
             <span className={styles.logoSub}>یزد · بافت تاریخی</span>
           </span>

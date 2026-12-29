@@ -174,7 +174,7 @@
   font-size: 28px;
   line-height: 2.15;
   color: var(--color-text);
-  margin-bottom: 24px;
+  margin-bottom: 8px;
 }
 
 .manifestoText {
@@ -185,7 +185,7 @@
 }
 
 .manifestoAuthor {
-  margin-top: 16px;
+  margin-bottom: 32px;
   color: var(--color-primary);
   font-size: 16px;
   letter-spacing: 2px;

@@ -1,19 +1,19 @@
 import styles from "./SignLogo.module.css";
 
 /**
- * تابلوی واقعی کافه — همان لوگوی دم در.
- * نسخهٔ اصلی با اصلاح نقطهٔ «چ»ِ «هیچ» در public/images/logo.png
+ * بازسازی «فنجان قهوه در طاق ایرانی» — تصویرسازی هیرو (فقط دسکتاپ).
+ * نسخهٔ تابلوی واقعی کافه در /images/logo.png است و در موبایل از هدر نمایش داده می‌شود.
  */
 export default function SignLogo() {
   return (
     <div className={styles.signWrap}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src="/images/logo.png"
-        alt="تابلوی نورانی کافه «به وقت هیچ» — دم در"
+        src="/images/hero-coffee-arch.webp"
+        alt="تصویرسازی یک فنجان قهوهٔ داغ در طاق ایرانی — کافه «به وقت هیچ»"
         className={styles.sign}
-        width={640}
-        height={640}
+        width={700}
+        height={933}
         loading="eager"
         fetchPriority="high"
       />

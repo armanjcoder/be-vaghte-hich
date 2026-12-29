@@ -16,14 +16,14 @@ export default function HomePage() {
   return (
     <>
       {/* ═══ HERO ═══ */}
-      <section className={styles.hero}>
+      <section className={styles.hero} id="hero">
         <div className={styles.heroText}>
           <h1 className={styles.heroTitle}>
             <span className={styles.heroLine1}>به وقتِ</span>
             <span className={styles.heroLine2}>هیچ</span>
           </h1>
           <p className={styles.heroTagline}>{site.tagline}</p>
-          <div className={styles.cta}>
+          <div className={styles.cta} id="hero-cta">
             <Link href="/menu" className="btn">
               منو رو ببین
               <span aria-hidden="true">←</span>
@@ -59,12 +59,12 @@ export default function HomePage() {
           <br />
           فردا که نیامده‌ست، فریاد مکن.
         </p>
+        <p className={styles.manifestoAuthor}>— خیام، رباعیات</p>
         <p className={styles.manifestoText}>
           «به وقت هیچ» یعنی همین‌حالا؛ نه حسرت دیروز و نه استرس فردا.
           چای که داغ است بنوش، قهوه که رسید بخور — و اگر اصلاً هیچ‌کاری
           نکردی، کسی نگاهت نمی‌کند.
         </p>
-        <p className={styles.manifestoAuthor}>— خیام، رباعیات</p>
       </Reveal>
 
       {/* ═══ سه ستون تجربه ═══ */}
