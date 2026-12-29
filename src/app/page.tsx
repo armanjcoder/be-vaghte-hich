@@ -18,9 +18,6 @@ export default function HomePage() {
       {/* ═══ HERO ═══ */}
       <section className={styles.hero}>
         <div className={styles.heroText}>
-          <p className={styles.kicker}>
-            <span className={styles.kickerDot} /> برای کسانی که عجله ندارند
-          </p>
           <h1 className={styles.heroTitle}>
             <span className={styles.heroLine1}>به وقتِ</span>
             <span className={styles.heroLine2}>هیچ</span>
@@ -28,19 +25,18 @@ export default function HomePage() {
           <p className={styles.heroTagline}>{site.tagline}</p>
           <div className={styles.cta}>
             <Link href="/menu" className="btn">
-              منو را ببین
+              منو رو ببین
               <span aria-hidden="true">←</span>
             </Link>
             <Link href="/feedback" className="btn btn-secondary">
               یک یادداشت بگذار
             </Link>
           </div>
-          {site.location && <p className={styles.heroLocation}>— {site.location}</p>}
+          {site.location && <p className={styles.heroLocation}>{site.location}</p>}
         </div>
 
         <div className={styles.heroArt}>
           <SignLogo />
-          <p className={styles.heroCaption}>همان تابلوی بالای در کافه</p>
         </div>
       </section>
 
@@ -121,7 +117,7 @@ export default function HomePage() {
         <p className={styles.finalSmall}>دلت که گرفت، بیا</p>
         <h2 className={styles.finalTitle}>یک فنجان،<br />بدون هیچ دلیلی</h2>
         <Link href="/menu" className="btn">
-          منو را ببین <span aria-hidden="true">←</span>
+          منو رو ببین <span aria-hidden="true">←</span>
         </Link>
       </Reveal>
     </>

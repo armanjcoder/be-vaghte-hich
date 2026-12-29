@@ -9,33 +9,6 @@
   min-height: 68vh;
 }
 
-.kicker {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 16px;
-  color: var(--color-primary);
-  background: rgba(217, 160, 91, 0.08);
-  border: 1px solid rgba(217, 160, 91, 0.35);
-  padding: 8px 16px;
-  border-radius: 999px;
-  margin-bottom: 16px;
-  width: max-content;
-}
-
-.kickerDot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--color-primary);
-  animation: pulse 1.8s ease-in-out infinite;
-}
-
-@keyframes pulse {
-  0%, 100% { opacity: 0.4; transform: scale(0.8); }
-  50% { opacity: 1; transform: scale(1.15); }
-}
-
 .heroTitle {
   font-family: var(--font-display);
   font-weight: 900;
@@ -49,6 +22,7 @@
   font-weight: 900;
   line-height: 1.5;
   color: var(--color-text);
+  text-shadow: 0 2px 1px rgba(0, 0, 0, 0.45);
 }
 
 .heroLine2 {
@@ -62,6 +36,7 @@
   background-clip: text;
   color: transparent;
   padding-inline-start: 0.06em;
+  filter: drop-shadow(0 2px 0 rgba(0, 0, 0, 0.4)) drop-shadow(0 14px 28px rgba(0, 0, 0, 0.55));
   animation: sheenMove 7s ease-in-out infinite alternate;
 }
 
@@ -94,12 +69,6 @@
 
 /* قاب طاقی بزرگ با عکس واقعی */
 
-
-.heroCaption {
-  font-size: 16px;
-  color: var(--color-text-muted);
-  letter-spacing: 2px;
-}
 
 .heroLocation {
   margin-top: 16px;
@@ -391,10 +360,6 @@
     padding-bottom: 24px;
     gap: 24px;
     text-align: center;
-  }
-  .kicker {
-    margin-inline: auto;
-    margin-bottom: 16px;
   }
   .heroTagline {
     margin-inline: auto;
