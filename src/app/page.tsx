@@ -43,7 +43,7 @@ export default function HomePage() {
       {/* ═══ تَیکِر ═══ */}
       <div className={styles.ticker} aria-hidden="true">
         <div className={styles.tickerTrack}>
-          {[...ticker, ...ticker].map((name, i) => (
+          {[...ticker, ...ticker, ...ticker].map((name, i) => (
             <span key={i} className={styles.tickerItem}>
               {name} <i className={styles.tickerStar}>·</i>
             </span>

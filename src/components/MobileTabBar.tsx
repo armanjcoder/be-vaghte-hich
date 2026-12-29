@@ -31,7 +31,7 @@ const TABS = [
   },
   {
     href: "/feedback",
-    label: "نظرسنجی",
+    label: "یادداشت",
     icon: (
       <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
         <path d="M4 6 h16 v12 h-9 l-5 4 v-4 H4 Z" />

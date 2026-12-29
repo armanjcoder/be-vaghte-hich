@@ -114,6 +114,7 @@
   position: relative;
   left: 50%;
   transform: translateX(-50%);
+  direction: ltr;
   white-space: nowrap;
   -webkit-mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
   mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
@@ -127,12 +128,14 @@
   direction: rtl;
   display: inline-flex;
   gap: 0;
-  animation: tickerMove 42s linear infinite;
+  animation: tickerMove 36s linear infinite;
   width: max-content;
+  will-change: transform;
 }
 
+/* یک دوره دقیقاً ۳۳.۳۳٪ (یک نسخه از سه نسخه) — سر و ته به هم وصل است */
 @keyframes tickerMove {
-  from { transform: translateX(-50%); }
+  from { transform: translateX(-33.3333%); }
   to { transform: translateX(0); }
 }
 

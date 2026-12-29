@@ -11,44 +11,72 @@
     bottom: 0;
     inset-inline: 0;
     z-index: 60;
-    padding: 8px 16px calc(8px + env(safe-area-inset-bottom, 0px));
-    background: rgba(27, 19, 13, 0.85);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
+    padding: 8px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+    background: rgba(24, 17, 12, 0.92);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    box-shadow: 0 -12px 36px rgba(0, 0, 0, 0.45);
   }
 
   .tab {
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
     gap: 4px;
+    min-height: 56px;
     padding: 8px;
     border-radius: 16px;
     color: var(--color-text-muted);
-    transition: color 0.2s, background 0.2s, transform 0.15s;
+    transition:
+      color 0.3s ease,
+      background 0.3s ease,
+      transform 0.15s ease;
     -webkit-tap-highlight-color: transparent;
   }
 
   .tab:active {
-    transform: scale(0.92);
+    transform: scale(0.93);
   }
 
   .icon {
     display: flex;
-    transition: transform 0.25s;
+    transition:
+      transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+      color 0.3s ease;
+  }
+
+  .icon svg {
+    stroke-width: 1.7;
+    transition: stroke-width 0.3s ease;
   }
 
   .label {
     font-size: 16px;
     font-weight: 700;
+    transition: color 0.3s ease;
   }
 
+  /* اکتیو: رنگ طلایی + پس‌زمینهٔ کاه‌گلی ملایم + ابرو/stroke پررنگ‌تر */
   .tabActive {
-    color: var(--color-primary);
-    background: rgba(217, 160, 91, 0.1);
+    color: var(--color-primary-strong);
+    background: rgba(217, 160, 91, 0.14);
+    box-shadow:
+      inset 0 0 0 1px rgba(185, 146, 99, 0.35),
+      0 6px 18px rgba(0, 0, 0, 0.35);
   }
 
   .tabActive .icon {
     transform: translateY(-2px);
+    color: var(--color-primary);
+  }
+
+  .tabActive .icon svg {
+    stroke-width: 2.3;
+  }
+
+  .tabActive .label {
+    color: var(--color-primary-strong);
+    font-weight: 800;
   }
 }
