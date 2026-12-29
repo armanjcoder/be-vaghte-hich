@@ -33,6 +33,7 @@ export default function Header() {
   const links = [
     { href: "/", label: "خانه" },
     { href: "/menu", label: "منو" },
+    { href: "/events", label: "رویدادها" },
     { href: "/feedback", label: "نظرسنجی" },
   ];
 

@@ -116,8 +116,6 @@
   transform: translateX(-50%);
   direction: ltr;
   white-space: nowrap;
-  -webkit-mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
-  mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
 }
 
 .ticker:hover .tickerTrack {

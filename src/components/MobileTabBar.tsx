@@ -30,6 +30,16 @@ const TABS = [
     ),
   },
   {
+    href: "/events",
+    label: "رویدادها",
+    icon: (
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+        <rect x="4" y="6" width="16" height="15" rx="3" />
+        <path d="M8.5 3.5 V7 M15.5 3.5 V7 M4 10 h16" />
+      </svg>
+    ),
+  },
+  {
     href: "/feedback",
     label: "یادداشت",
     icon: (
