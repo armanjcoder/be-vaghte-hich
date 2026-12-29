@@ -12,15 +12,15 @@
 .heroTitle {
   font-family: var(--font-display);
   font-weight: 900;
-  line-height: 1.15;
-  margin-bottom: 16px;
+  line-height: 1.05;
+  margin-bottom: 24px;
 }
 
 .heroLine1 {
   display: block;
-  font-size: 28px;
+  font-size: clamp(2.75rem, 8vw, 4.5rem);
   font-weight: 900;
-  line-height: 1.5;
+  line-height: 1.35;
   color: var(--color-text);
   text-shadow: 0 2px 1px rgba(0, 0, 0, 0.45);
 }
@@ -29,7 +29,7 @@
   display: block;
   line-height: 1.15;
   font-weight: 900;
-  font-size: 48px;
+  font-size: clamp(5rem, 17vw, 9rem);
   background: linear-gradient(160deg, #e2cfa8 0%, #b99263 38%, #a8673a 78%, #8a4a2b 100%);
   background-size: 240% 240%;
   -webkit-background-clip: text;
