@@ -419,3 +419,10 @@
     padding: 64px 8px 24px;
   }
 }
+
+/* موبایل: لوگوی بزرگ هیرو پنهان — لوگو از هدر معلوم است */
+@media (max-width: 860px) {
+  .heroArt {
+    display: none;
+  }
+}
