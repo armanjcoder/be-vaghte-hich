@@ -1,0 +1,10 @@
+# کافه «به وقت هیچ» — سی‌پنل (Apache/LiteSpeed)
+DirectoryIndex index.html
+Options -Indexes
+
+RewriteEngine On
+
+# آدرس‌های زیبای Next.js (خروجی build:static به صورت menu.html است)
+RewriteRule ^menu/?$ /menu.html [L]
+RewriteRule ^events/?$ /events.html [L]
+RewriteRule ^feedback/?$ /feedback.html [L]
